@@ -36,8 +36,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-01)_ — `v1.c`  
+1. **Step 1 · first solve** _(2026-12-01)_  
    This solution employs binary search on the potential answer range. For any given number `X`, we efficiently calculate how many ugly numbers are less than or equ
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.c`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.c`](./solution.c).

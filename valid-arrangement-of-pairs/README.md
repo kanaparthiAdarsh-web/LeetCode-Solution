@@ -52,8 +52,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-06)_ — `v1.c`  
+1. **Step 1 · first solve** _(2026-12-06)_  
    Problem: Valid Arrangement of Pairs (LeetCode Hard)
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.c`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.c`](./solution.c).

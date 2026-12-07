@@ -41,10 +41,12 @@
 AnyPush tracked this solution across **2 steps**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-07)_ — `v1.c`  
+1. **Step 1 · first solve** _(2026-12-07)_  
    Core Idea:
-2. **Step 2 · improved** _(2026-12-07)_ — `v2.c`  
+2. **Step 2 · improved** _(2026-12-07)_  
    Problem: Minimum Number of Food Buckets to Feed the Hamsters (LeetCode)
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.c`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.c`](./solution.c).

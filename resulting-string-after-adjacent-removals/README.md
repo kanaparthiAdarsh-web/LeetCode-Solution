@@ -58,8 +58,10 @@
 AnyPush tracked this solution across **1 step**.
 
 ## Journey
-1. **Step 1 · first solve** _(2026-12-05)_ — `v1.c`  
+1. **Step 1 · first solve** _(2026-12-05)_  
    Approach: We simulate the adjacent removal process in a single pass using the input string itself as a stack via an in-place write pointer. When the current cha
+
+> ✅ **Merged** — the per-step files were collapsed into `solution.c`. The journey above is the kept record.
 
 ## Current solution
 See [`solution.c`](./solution.c).

@@ -38,11 +38,13 @@
 > 1 <= hamsters.length <= 105
 > hamsters[i] is either'H' or '.'.
 
-AnyPush tracked this solution across **1 step**.
+AnyPush tracked this solution across **2 steps**.
 
 ## Journey
 1. **Step 1 · first solve** _(2026-12-07)_ — `v1.c`  
    Core Idea:
+2. **Step 2 · improved** _(2026-12-07)_ — `v2.c`  
+   Problem: Minimum Number of Food Buckets to Feed the Hamsters (LeetCode)
 
 ## Current solution
 See [`solution.c`](./solution.c).
